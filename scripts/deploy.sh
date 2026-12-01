@@ -1,7 +1,7 @@
 #!/bin/bash
 set -e
 
-PROFILE="shoplite"
+PROFILE="${AWS_PROFILE:-shoplite}"
 REGION="us-east-1"
 OWNER="Khalil"
 ENVIRONMENT="dev"
