@@ -3,7 +3,7 @@ set -e
 
 PROFILE="shoplite"
 REGION="us-east-1"
-OWNER="Walid"
+OWNER="Khalil"
 ENVIRONMENT="dev"
 
 echo "=== Deploying ShopLite infrastructure ==="

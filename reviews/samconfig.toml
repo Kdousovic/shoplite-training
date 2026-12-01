@@ -7,7 +7,7 @@ s3_prefix = "shoplite-reviews"
 region = "us-east-1"
 confirm_changeset = true
 capabilities = "CAPABILITY_IAM"
-parameter_overrides = "Environment=\"dev\" Owner=\"Walid\""
+parameter_overrides = "Environment=\"dev\" Owner=\"Khalil\""
 image_repositories = []
 
 [default.global.parameters]

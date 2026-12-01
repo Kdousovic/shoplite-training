@@ -9,7 +9,7 @@ Parameters:
     AllowedValues: [dev, prod]
   Owner:
     Type: String
-    Default: Walid
+    Default: Khalil
 
 Globals:
   Function:
