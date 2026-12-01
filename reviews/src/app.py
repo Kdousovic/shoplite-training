@@ -34,7 +34,7 @@ def logged(func):
 def _resp(code, body):
     return {
         "statusCode": code,
-        "headers": {"Content-Type": "application/json"},
+        "headers": {"Content-Type": "application/json", "X-Reviews-Version": "v2"},
         "body": json.dumps(body, default=lambda o: int(o) if isinstance(o, Decimal) else str(o)),
     }
 
