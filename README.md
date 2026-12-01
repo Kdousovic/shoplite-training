@@ -119,5 +119,6 @@ This is a learning project, not a production setup.
 
 - HTTP only: there is no domain or TLS certificate.
 - `POST /reviews` has no authentication.
+- `/boom` on the web and catalog services raises an error on purpose, to test logs and alarms. It is publicly reachable.
 - The catalog test listener (port 8080) is open to the internet.
 - The `prod` environment is accepted by the templates, but scripts and some config files are set to `dev`.

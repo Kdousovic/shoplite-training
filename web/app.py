@@ -50,6 +50,12 @@ def log_request(response):
     return response
 
 
+@app.route("/boom")
+def boom():
+    # Lab only: triggers a 500 to test logs and alarms
+    raise RuntimeError("boom")
+
+
 # Initial product catalogue (part of the monolith)
 PRODUCTS = [
     {"id": 1, "name": "Wireless Headphones", "price": 59.99, "emoji": "🎧"},
