@@ -78,7 +78,7 @@ Resources:
       DeploymentPreference:
         Type: Canary10Percent5Minutes
         Alarms:
-          - !Ref ReviewsErrorsAlarm
+          - !Ref ReviewsPostErrorsAlarm
         Hooks:
           PreTraffic: !Ref SmokeFunction
 
@@ -109,6 +109,22 @@ Resources:
       Dimensions:
         - Name: FunctionName
           Value: !Sub shoplite-${Environment}-reviews-get
+      Statistic: Sum
+      Period: 60
+      EvaluationPeriods: 1
+      Threshold: 1
+      ComparisonOperator: GreaterThanOrEqualToThreshold
+      TreatMissingData: notBreaching
+
+  ReviewsPostErrorsAlarm:
+    Type: AWS::CloudWatch::Alarm
+    Properties:
+      AlarmName: !Sub shoplite-${Environment}-reviews-post-errors
+      Namespace: AWS/Lambda
+      MetricName: Errors
+      Dimensions:
+        - Name: FunctionName
+          Value: !Sub shoplite-${Environment}-reviews-post
       Statistic: Sum
       Period: 60
       EvaluationPeriods: 1

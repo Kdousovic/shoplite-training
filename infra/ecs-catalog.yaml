@@ -44,7 +44,7 @@ Resources:
       checkov:
         skip:
           - id: CKV_AWS_158
-            comment: Logs chiffres par defaut par CloudWatch ; cle KMS hors perimetre du lab.
+            comment: CloudWatch encrypts logs by default; a KMS key is out of lab scope.
     Properties:
       LogGroupName: !Sub /shoplite/${Environment}/catalog
       RetentionInDays: 14

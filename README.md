@@ -30,7 +30,7 @@ Each service has its own CodePipeline, triggered by pushes to `main` that touch 
 - **Catalog:** source, Docker build and push to ECR, blue/green deploy.
 - **Reviews:** source, `sam build` and `sam package`, CloudFormation deploy.
 
-The web pipeline's security scan runs `cfn-lint` and `checkov` on `infra/`, `bandit` on the web and catalog code, and `pip-audit` on the web dependencies. Skipped checks and the reasons for them are listed in `.checkov.yaml` (comments are in French).
+The web pipeline's security scan runs `cfn-lint` and `checkov` on `infra/`, `bandit` on the web and catalog code, and `pip-audit` on the web dependencies. Skipped checks and the reasons for them are listed in `.checkov.yaml`.
 
 ## Observability and safety nets
 
@@ -108,7 +108,7 @@ Templates that take an `Owner` parameter need it set. Templates that create IAM 
 
 ### Teardown
 
-- `scripts/reset.sh` removes all ShopLite stacks, including reviews data, ECR images and artifacts. It reads your AWS settings (such as `AWS_PROFILE` and `AWS_REGION`) from a local `env.sh` file, which is not committed.
+- `scripts/reset.sh` removes all ShopLite stacks, including reviews data, ECR images and artifacts. It reads your AWS settings (such as `AWS_PROFILE` and `AWS_REGION`) from a local `env.sh` file, which is not committed. Copy `env.sh.example` to create it.
 - `scripts/destroy.sh` removes only the base stacks created by `deploy.sh`.
 
 Both keep the secrets. Run them from the repository root.

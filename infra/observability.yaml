@@ -83,7 +83,8 @@ Resources:
                 "alarms": [
                   "arn:aws:cloudwatch:${AWS::Region}:${AWS::AccountId}:alarm:shoplite-${Environment}-web-5xx",
                   "arn:aws:cloudwatch:${AWS::Region}:${AWS::AccountId}:alarm:shoplite-${Environment}-catalog-5xx",
-                  "arn:aws:cloudwatch:${AWS::Region}:${AWS::AccountId}:alarm:shoplite-${Environment}-reviews-errors"
+                  "arn:aws:cloudwatch:${AWS::Region}:${AWS::AccountId}:alarm:shoplite-${Environment}-reviews-errors",
+                  "arn:aws:cloudwatch:${AWS::Region}:${AWS::AccountId}:alarm:shoplite-${Environment}-reviews-post-errors"
                 ]
               }
             },

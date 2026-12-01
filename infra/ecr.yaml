@@ -26,7 +26,7 @@ Resources:
       LifecyclePolicy:
         LifecyclePolicyText: |
           {"rules": [{"rulePriority": 1,
-            "description": "Garder les 10 dernières images",
+            "description": "Keep the last 10 images",
             "selection": {"tagStatus": "any", "countType":
               "imageCountMoreThan", "countNumber": 10},
             "action": {"type": "expire"}}]}
